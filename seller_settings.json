@@ -1,0 +1,23 @@
+{
+  "_note": "Edit fields below. logo_file and footer_file must match filenames in your GitHub repo root.",
+
+  "logo_file": "logo.png",
+  "footer_file": "footer.png",
+
+  "company_en": "Start Solution LLC.",
+  "company_ar": "شركة بداية الحلول التقنية المحدودة",
+  "city_ar": "الحسن بن علي، حي الروضة، الرياض، المملكة العربية السعودية",
+
+  "seller_name": "شركة بداية الحلول التقنية المحدودة",
+  "seller_vat": "311976885400003",
+  "seller_cr": "7037665879",
+  "seller_phone": "00966531531989",
+  "seller_city": "الرياض",
+  "seller_country": "المملكة العربية السعودية",
+
+  "seller_building": "",
+  "seller_street": "الحسن بن علي",
+  "seller_district": "حي الروضة",
+  "seller_postal": "13213",
+  "seller_additional": ""
+}
